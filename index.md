@@ -1,6 +1,6 @@
 ---
 layout: home
-description: Rasmus Kampmann, Freelance Power BI Consultant in Odense, Denmark. Power BI Developer, Power Platform Consultant and Data Analyst. I build business systems that combine data, apps and AI for supply chain and agri-food companies. Hourly contracts, hybrid in Denmark or remote for Europe and the US.
+description: Rasmus Kampmann, Data & AI Systems Consultant in Odense, Denmark. Forward Deployed Engineer, Business Systems Analyst, Power BI Developer and Data Analyst. I connect business, data and AI so supply chain companies run on one system. Freelance projects and longer contracts, hybrid in Denmark or remote for Europe and the US.
 redirect_from:
   - /projects/01-cold-call-funnel/
   - /projects/02-channel-performance/
@@ -14,14 +14,15 @@ redirect_from:
       <img src="{{ '/assets/images/me/hero-portrait.jpg?v=3' | relative_url }}" alt="Rasmus Kampmann" onerror="this.src='{{ '/assets/images/me/headshot.jpg' | relative_url }}'" />
     </div>
     <p class="hero-name">Hi, I'm Rasmus Kampmann</p>
-    <h1>Freelance Power BI Consultant</h1>
+    <h1>Data &amp; AI Systems Consultant</h1>
     <ul class="hero-stack">
       <li>Power BI</li>
       <li>Power Apps</li>
-      <li>Azure SQL</li>
+      <li>SQL</li>
       <li>Python</li>
+      <li>Claude</li>
     </ul>
-    <p class="hero-background">Power BI Developer, Power Platform Consultant and Data Analyst. I build business systems that combine data, apps and AI for supply chain and agri-food companies. Hourly contracts on longer engagements, hybrid in Denmark up to three days a week or remote for Europe and the US. Rate on request.</p>
+    <p class="hero-background">I connect business, data and AI so supply chain companies run on one system instead of scattered spreadsheets, and I judge every build by the time and money it gives back. Freelance projects and longer contracts, hybrid in Denmark up to three days a week or remote for Europe and the US. Rate on request.</p>
     <div class="hero-social">
       <a href="{{ site.author.linkedin }}" target="_blank" rel="noopener" aria-label="LinkedIn">
         <svg viewBox="0 0 24 24" fill="currentColor"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
@@ -40,7 +41,7 @@ redirect_from:
 <section class="offer-section offer-section--alt" id="what">
   <div class="container">
     <span class="eyebrow">What I do</span>
-    <h2>One system in four layers, on the Microsoft data stack.</h2>
+    <h2>One system in four layers, from the business problem to AI.</h2>
     <p class="offer-lead">On a contract I take one layer or all four, inside your team or as the one person who builds it end to end.</p>
     <div class="offer-cards offer-cards--four">
       <article class="offer-card">
@@ -69,10 +70,10 @@ redirect_from:
         <h3>AI and automation</h3>
         <p>Claude beside the system, connected to the database through MCP, proposing changes a person approves.</p>
         <p class="offer-tools"><strong>Tools:</strong> Claude Code, VS Code, GitHub, MCP, Python</p>
-        <p class="offer-case"><a href="{{ '/projects/veginova-power-platform-ai/' | relative_url }}">Case: Claude Code, MCP and my sign-off on every release &rarr;</a></p>
+        <p class="offer-case"><a href="{{ '/projects/veginova-power-platform-ai/' | relative_url }}">Case: Claude Code, MCP and a person approving every change &rarr;</a></p>
       </article>
     </div>
-    <p class="offer-note">I also build on Google Workspace and on custom stacks with Postgres and Python.</p>
+    <p class="offer-note">I also bring revenue operations experience: lead data, outbound and CRM systems.</p>
   </div>
 </section>
 
@@ -114,10 +115,11 @@ redirect_from:
 
       <div class="experience-card">
         <p class="experience-date">Nov 2026 to now</p>
-        <h4 class="experience-role">Freelance Power BI &amp; Power Platform Consultant</h4>
+        <h4 class="experience-role">Data &amp; AI Systems Consultant</h4>
         <p class="experience-company">Own business · Odense, Denmark · hybrid or remote</p>
         <ul class="experience-bullets">
-          <li>I take hourly contracts on longer engagements: Power BI, Power Platform, Azure SQL and Python.</li>
+          <li>I help supply chain companies connect their data, apps and AI into one system, on the tools they already use. Each project is scoped around one business problem and judged on the time and money it gives back.</li>
+          <li>Connecting accounting, ERP, CRM and Excel data, Power BI and Power Apps on top, and AI workflows with Claude and Power Automate, with a human check before anything reaches a live system.</li>
           <li>Hybrid in Denmark up to three days a week, or remote for Europe and the US.</li>
         </ul>
       </div>
@@ -130,7 +132,7 @@ redirect_from:
 
         <div class="experience-subrole">
           <p class="experience-date">Jun 2026 to now</p>
-          <p class="experience-subrole-title">Power BI &amp; Power Apps Developer</p>
+          <p class="experience-subrole-title">Business Systems Analyst · Power BI &amp; Power Apps Developer</p>
           <ul class="experience-bullets">
             <li>Mapped sales, inventory, production and finance data from Excel, SharePoint and e-conomic into one source of truth.</li>
             <li>Power BI dashboards and semantic models for sales, inventory and finance.</li>
@@ -166,7 +168,7 @@ redirect_from:
       <div class="experience-card">
         <p class="experience-date">Feb to May 2026</p>
         <h4 class="experience-role">Digi-Tal Regnskab</h4>
-        <p class="experience-company">Digital accounting firm for small businesses · Data Analyst (Commercial)</p>
+        <p class="experience-company">Digital accounting firm for small businesses · Sales and Data Analyst</p>
         <p class="experience-transition">An outbound sales system from lead sourcing to CRM handoff, combining data, AI and automation, built in four months.</p>
         <ul class="experience-bullets">
           <li>Revenue and customer acquisition analysis across Meta, Google, LinkedIn, cold calling and inbound, reconciled to the accounts.</li>
@@ -182,7 +184,7 @@ redirect_from:
       <div class="experience-card">
         <p class="experience-date">Jan 2025 to Jan 2026</p>
         <h4 class="experience-role">Outlier</h4>
-        <p class="experience-company">AI &amp; LLM Data Analyst · LLM evaluation in Danish</p>
+        <p class="experience-company">AI Trainer · LLM evaluation in Danish</p>
         <p class="experience-transition">Reviewed and annotated 1,000+ Danish AI conversations used to train large language models. It taught me how LLMs answer, where they go wrong and how to evaluate their output, which I use when I build AI into business systems.</p>
         <p class="experience-stack"><strong>Skills:</strong> LLM evaluation · data annotation · prompt review · generative AI</p>
       </div>
@@ -240,13 +242,13 @@ redirect_from:
           </details>
           <details>
             <summary>How I use AI</summary>
-            <p>I build with Claude Code in VS Code and GitHub, connect Claude to the database through MCP, and automate with Power Automate and Python. AI drafts from written procedures, and I review and sign off every release.</p>
+            <p>I build with Claude Code in VS Code and GitHub, connect Claude to the database through MCP, and automate with Power Automate and Python. AI drafts from written procedures, and I review and approve every release.</p>
             <p>In the systems I build, the numbers come from the database and a person confirms what the AI proposes.</p>
           </details>
           <details>
             <summary>The technical layer</summary>
             <p>Power BI end to end: semantic models, DAX, Power Query, report design, distribution and access. I connect it to the sources a business already runs on: Azure SQL, SQL Server, PostgreSQL, SharePoint, Excel and APIs.</p>
-            <p>Beyond reports: data modelling in SQL, apps in Power Apps, automation with Power Automate and Python. I also build on Google Workspace and on custom stacks with Postgres and Python.</p>
+            <p>Beyond reports: data modelling in SQL, apps in Power Apps, automation with Power Automate and Python.</p>
           </details>
           <details>
             <summary>Certificates and languages</summary>
@@ -279,7 +281,7 @@ redirect_from:
   <div class="container">
     <span class="eyebrow">Contact</span>
     <h2>Hire me by the hour.</h2>
-    <p class="section-sub">Book a 20-minute call, or write to <a href="mailto:{{ site.author.email }}">{{ site.author.email }}</a> with the project, the dates and the hours. Recruiters and companies use the same route, and I reply within one working day.</p>
+    <p class="section-sub">Book a 20-minute call, or write to <a href="mailto:{{ site.author.email }}">{{ site.author.email }}</a> with the project, the dates and the hours. Recruiters and companies use the same route: I take freelance work and I am open to the right role. I reply within one working day.</p>
     <a href="{{ booking }}" class="btn-primary" target="_blank" rel="noopener">Book a call &rarr;</a>
     <p class="cta-soft-footnote" id="cv"><a href="{{ '/assets/files/rasmus-kampmann-cv.pdf' | relative_url }}" download>Download my CV (PDF)</a> &middot; <a href="{{ site.author.linkedin }}" target="_blank" rel="noopener">LinkedIn</a></p>
   </div>
