@@ -5,7 +5,7 @@ tagline: "Excel and the accounting export go into one Azure SQL database with th
 description: "How I built the data foundation and the Power BI reporting at Veginova, a family-owned seed company: Excel on SharePoint and the accounting export into Azure SQL, a Python load service, two semantic models and four reports. Three revenue numbers became one, and the production plan matches the planner's own spreadsheet."
 tools: [Power BI, DAX, Power Query, Azure SQL, T-SQL, Python, Azure Functions]
 facts:
-  role: "Built on my own at Veginova, my family's seed company, as Data Analyst and then Power BI & Power Apps Developer"
+  role: "Built on my own at Veginova, my family's seed company, as Data Analyst"
   when: "2025 to 2026"
   stack: "Power BI, DAX, Power Query, Azure SQL, T-SQL, Python, Azure Functions, Logic Apps"
   result: "Three revenue numbers became one, tied to the official accounts. The production plan matches the planner's own spreadsheet with zero mismatches."
@@ -91,12 +91,11 @@ I tested a statistical forecast against the sales history and refused it, becaus
 - A forecast range per variety and season, with a low, a base and a high figure calculated in SQL and versions that are approved and frozen. It's built, and the planner doesn't work from it yet.
 - The integration that reads from and books into the accounting system. It's built and tested in the test copy, and it waits on credentials and the bookkeeper's approval.
 
-## What I bring to a contract
+## What it does for the business
 
-- Power BI end to end: the semantic model, DAX, Power Query, report design and the publish.
-- The database behind the reports: Azure SQL, T-SQL, numbered migrations, and a test copy before live.
-- Python loads on a schedule in Azure Functions, with a quarantine for rows that fail.
-- A number check on every change, so your finance people see the same total in the report as in the accounts.
-- I work by the hour on longer engagements, inside your team or as the one person who builds it all.
+- **Sales** can see what is in stock and what is coming before they promise anything to a customer.
+- **Production** can see a shortage early. Seed takes about a year to grow, so a shortage found late can't be fixed that season.
+- **Finance** sees the same total in the report as in the accounts, because it's checked on every change.
+- **Management** discusses what to do about a number, because there's only one version of it.
 
-The app and the AI layer on the same database: [Power Platform and AI development at a seed company]({{ '/projects/veginova-power-platform-ai/' | relative_url }}).
+The app and the AI layer on the same database: [An ERP system for a seed company, on Power Apps, Azure SQL and AI]({{ '/projects/veginova-power-platform-ai/' | relative_url }}).
