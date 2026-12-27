@@ -2,8 +2,8 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Rasmus Kampmann, CV (draft 2026-11)</title>
-<!-- DRAFT for Rasmus's review, 2026-11-22. Not linked from the site. Sources: _claims-2026-11.md. -->
+<title>Rasmus Kampmann, CV</title>
+<!-- Updated 2026-12-26 to the position Data Analyst & ERP Specialist. Sources: _claims-2026-11.md. -->
 <style>
   @page { size: A4; margin: 13mm 15mm 13mm 15mm; }
   * { margin: 0; padding: 0; box-sizing: border-box; }
@@ -43,7 +43,7 @@
 <body>
 
 <div class="name">RASMUS KAMPMANN</div>
-<div class="headline">Freelance Power BI Developer &amp; Power Platform Consultant</div>
+<div class="headline">Data Analyst &amp; ERP Specialist</div>
 <div class="contact">
   Odense, Denmark <span>·</span>
   <a href="tel:+4523818782">+45 23 81 87 82</a> <span>·</span>
@@ -55,44 +55,41 @@
 
 <h2>Profile</h2>
 <div class="summary">
-  <p>I build business systems that combine data, apps and AI for supply chain and agri-food companies, on the Microsoft data stack: Power BI, Power Platform, Azure SQL and Python.</p>
-  <p>I've built every layer myself at a seed company: the database with the business rules, the Power Apps operations app, the Power BI reports and the AI on top.</p>
-  <p>I work agentic. I build with Claude Code in VS Code and GitHub, AI drafts from written procedures and review agents, and I review and sign off every release.</p>
-  <p>Available for hourly freelance contracts on longer engagements: hybrid in Denmark up to three days a week, or remote for clients in Europe and the US.</p>
+  <p>I work between the commercial and tech side of supply chain, across Europe and Latin America, in Danish, English and Spanish. I use data and AI to bring sales, stock and finance together in one system, so everyone works from the same numbers.</p>
+  <p>I'm building the ERP system at Veginova, a seed company, where I started in marketing and operations. From February 2027 I'm taking my master's in International Business and Marketing at SDU.</p>
 </div>
 
 <h2>Core Skills</h2>
 <div class="stack-table">
-  <p><strong>Data foundation:</strong> Azure SQL, T-SQL, Python, Azure Functions, Logic Apps. One source of truth with the business rules in the database.</p>
-  <p><strong>Business applications:</strong> Power Apps, Power Automate, Excel, SharePoint. Apps where teams enter orders, stock and plans, with Excel kept as a front door.</p>
-  <p><strong>Reporting:</strong> Power BI, DAX, Power Query. Semantic models and dashboards for sales, inventory and finance.</p>
-  <p><strong>AI and automation:</strong> Claude Code, VS Code, GitHub, MCP, Python. Claude beside the system, proposing changes a person approves.</p>
+  <p><strong>Supply chain and operations:</strong> inventory, demand and production planning, quality control, order to invoice.</p>
+  <p><strong>Commercial and finance:</strong> customer sourcing, trade fairs, CRM, outreach, sales channel analysis, invoicing, budgets and forecasts.</p>
+  <p><strong>Data and systems:</strong> Power BI, DAX, SQL, Azure SQL, Power Apps, Power Automate, Excel, Python, web scraping.</p>
+  <p><strong>AI and automation:</strong> Claude, AI agents, n8n. A person approves before anything reaches a live system.</p>
 </div>
 
 <h2>Experience</h2>
 
 <div class="role">
-  <div class="role-head"><span class="role-title">Freelance Power BI &amp; Power Platform Consultant</span><span class="role-date">Nov 2026 to Present</span></div>
-  <div class="role-sub"><span>Rasmus Kampmann (own business)</span><span>Odense, Denmark</span></div>
-  <ul>
-    <li>I take hourly contracts on longer engagements: Power BI, Power Platform, Azure SQL and Python.</li>
-    <li>Hybrid in Denmark up to three days a week, or remote for clients in Europe and the US.</li>
-  </ul>
-</div>
-
-<div class="role">
-  <div class="role-head"><span class="role-title">Power BI &amp; Power Apps Developer</span><span class="role-date">Jun 2026 to Present</span></div>
+  <div class="role-head"><span class="role-title">Data Analyst &amp; ERP Specialist</span><span class="role-date">Jun 2026 to Present</span></div>
   <div class="role-sub"><span>Veginova Seeds (family-owned seed company, my family's)</span><span>Odense, Denmark</span></div>
-  <p class="role-lead">I build and run the company's system on my own: Excel on SharePoint and the accounting export feed an Azure SQL database with the business rules, with Power BI reports and a Power Apps operations app on top.</p>
+  <p class="role-lead">I'm building the company's ERP system on my own, from scattered Excel files to one Azure SQL database with the business rules, a Power Apps app and Power BI reports on top.</p>
   <ul>
-    <li>Moved the system from Postgres (Supabase) to Azure SQL in August 2026, with a test copy and a live copy. Prototyped Microsoft Fabric first and dropped it on cost.</li>
+    <li>Moved the system from Postgres (Supabase) to Azure SQL in August 2026, with a test copy and a live copy.</li>
     <li>Built a Python load service in Azure Functions that loads the Excel files and parks failed rows in quarantine. It refreshes itself every ten minutes during the working day.</li>
     <li>Built two Power BI semantic models and four reports, with daily operational reports kept apart from analysis reports. Made the invoices the source for revenue: three revenue numbers became one, tied to the official accounts, and it is checked again on every change.</li>
     <li>Moved the planner's production calculation into SQL. The production plan matches the planner's own spreadsheet with zero mismatches.</li>
     <li>Built a Power Apps operations app with nine screens, generated from Python, for orders, invoices, credit notes, stock, germination tests, payments and month-end close. Permissions are enforced in the database.</li>
+    <li>Work with invoices, bookkeeping, budgets and forecasts.</li>
     <li>Built lot traceability into the database. Stock is calculated from every movement since the last count, lot by lot. A lot can only be sold once its quality test releases it.</li>
   </ul>
   <p class="stack-line"><strong>Stack:</strong> Azure SQL, T-SQL, Power BI, DAX, Power Query, Power Apps, Power Automate, Python, Azure Functions, Logic Apps, Entra ID, Claude Code, MCP</p>
+</div>
+
+<div class="role">
+  <div class="role-head"><span class="role-title">Agriculture market intelligence, own project</span><span class="role-date">Apr 2026 to Jul 2026</span></div>
+  <ul>
+    <li>Built a platform that collected news, regulations and market data for the seed industry from more than 200 public sources, with AI to translate, sort and answer questions.</li>
+  </ul>
 </div>
 
 <div class="role">
@@ -113,7 +110,6 @@
   <ul>
     <li>Built the first version of the operations and finance reporting: Power BI dashboards with DAX and Power Query, a Postgres database on Supabase and a Streamlit app in Python.</li>
     <li>Wrote SQL on the Excel files and the e-conomic accounting exports, my first work with accounting data.</li>
-    <li>Built an agriculture market intelligence platform that collected news, regulations and market data from 228 sources with AI agents and answered questions through a retrieval-based chat.</li>
   </ul>
   <p class="stack-line"><strong>Stack:</strong> Power BI, DAX, Power Query, SQL, PostgreSQL, Supabase, Python, Streamlit, Excel</p>
 </div>
@@ -122,12 +118,13 @@
   <div class="role-head"><span class="role-title">Marketing &amp; Operations</span><span class="role-date">Aug 2023 to May 2025</span></div>
   <div class="role-sub"><span>Veginova Seeds</span><span>Odense, Denmark</span></div>
   <ul>
-    <li>Worked with customers and trade fairs, and visited seed production in Costa Rica, Panama and Mexico. The data work grew out of this role.</li>
+    <li>Customer sourcing, trade fairs, marketing and daily operations.</li>
+    <li>Visited seed production in Costa Rica, Panama and Mexico. The data work grew out of this role.</li>
   </ul>
 </div>
 
 <div class="role">
-  <div class="role-head"><span class="role-title">AI &amp; LLM Data Analyst</span><span class="role-date">Jan 2025 to Jan 2026</span></div>
+  <div class="role-head"><span class="role-title">AI Trainer, LLM evaluation in Danish</span><span class="role-date">Jan 2025 to Jan 2026</span></div>
   <div class="role-sub"><span>Outlier</span><span>Remote</span></div>
   <ul>
     <li>Reviewed more than 1,000 Danish AI conversations.</li>
@@ -148,12 +145,14 @@
   <div class="role-head"><span class="role-title">Marketing &amp; Digital Graduate</span><span class="role-date">Jan 2023 to Aug 2023</span></div>
   <div class="role-sub"><span>Damstahl Danmark</span><span>Denmark</span></div>
   <ul>
-    <li>Maintained product data in ERP and CRM.</li>
+    <li>Part-time during my bachelor's: product data in ERP and CRM, and Excel dashboards for campaigns.</li>
   </ul>
 </div>
 
 <div class="avoid-break">
 <h2>Education</h2>
+<div class="role-head"><span class="role-title">Master's in International Business and Marketing</span><span class="role-date">Feb 2027 to 2029 (expected)</span></div>
+<div class="role-sub"><span>SDU, University of Southern Denmark</span><span>Odense, Denmark</span></div>
 <div class="role-head"><span class="role-title">Bachelor of Business Administration (BBA)</span><span class="role-date">2020 to 2023</span></div>
 <div class="role-sub"><span>Aarhus BSS, Aarhus University</span><span>Aarhus, Denmark</span></div>
 <div class="role-head"><span class="role-title">Exchange semester</span><span class="role-date">2022</span></div>

@@ -1,11 +1,11 @@
 ---
 layout: project
-title: "Power Platform and AI development at a seed company"
+title: "An ERP system for a seed company, on Power Apps, Azure SQL and AI"
 tagline: "A Power Apps operations app on Azure SQL for orders, invoices, stock and quality tests, built with Claude Code and released on my sign-off."
 description: "How I built the Power Apps operations app at Veginova, a family-owned seed company: nine screens on Azure SQL, generated from Python, with lot traceability, a quality gate and permissions in the database. Built with Claude Code in VS Code and GitHub, and every release is signed off by me."
 tools: [Power Apps, Power Automate, Azure SQL, T-SQL, Python, Claude Code, MCP]
 facts:
-  role: "Built on my own at Veginova, my family's seed company, as Power BI & Power Apps Developer"
+  role: "Built on my own at Veginova, my family's seed company, as Data Analyst & ERP Specialist"
   when: "2026"
   stack: "Power Apps, Power Automate, Azure SQL, T-SQL, Entra ID, Python, Claude Code, VS Code, GitHub, MCP"
   result: "A lot can only be sold once its quality test releases it. Stock is calculated from every movement since the last count, lot by lot."
@@ -46,7 +46,7 @@ Seed is sold by lot, so the company needs to trace each lot from its test to the
 
 ### The operations app
 
-A Power Apps canvas app on the live database, with nine screens: today, sales, stock, finance, plan, tasks, analysis, settings and breeding. It works in three languages.
+A Power Apps canvas app on the live database, with nine screens: today, sales, stock, finance, plan, tasks, analysis, settings and breeding. It works in Danish, English and Spanish.
 
 The app covers sales orders, invoices and credit notes with a PDF, stock movements and stock counts, germination tests, payments and reminders, month-end close and tasks. A person does each of these in one place, and the database checks the entry before it's stored.
 
@@ -94,12 +94,11 @@ AI calculates no number in the system. The numbers come from SQL, and I refused 
 - A phone scan app with five screens for seed packets, sowing plans, stock counts and bills. It was published in November 2026, and the staff don't use it daily yet.
 - The accounting integration. It's built and tested in the test copy, and it waits on credentials and the bookkeeper's approval.
 
-## What I bring to a contract
+## What it does for the business
 
-- Power Apps canvas apps on Azure SQL, with Power Automate and SharePoint where they fit.
-- Business rules and permissions in the database, so the app stays thin and the rules hold for every tool that connects.
-- A test copy and a live copy, the same build to both, and a written check before each release.
-- Agentic development with Claude Code, with a person accountable for every release. On your contract that person is me.
-- I work by the hour on longer engagements, inside your team or as the one person who builds it all.
+- **Sales** can only sell a lot that has passed its quality test, so an untested lot doesn't reach a customer.
+- **The warehouse** can trace every lot from its test to the order it went on.
+- **Finance** has orders, invoices, credit notes and payments in one place, with an approval on every write-off.
+- **Colleagues in different countries** can use the same app, because it works in Danish, English and Spanish.
 
 The data foundation and the reports on the same database: [Power BI, SQL and data analytics at a seed company]({{ '/projects/veginova-power-bi/' | relative_url }}).
